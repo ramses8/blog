@@ -13,6 +13,25 @@
     "gyeonggi-do"
   ],
   "published_at": "2026-12-12",
+  "cover_photo": 13,
+  "quick_info": [
+    {
+      "label": "Location",
+      "value": "Sangdong, Wonmi-gu, Bucheon-si, Gyeonggi-do"
+    },
+    {
+      "label": "Price",
+      "value": "12,000 KRW (regular & extra-large same price, free steamed rice)"
+    },
+    {
+      "label": "Hours",
+      "value": "10:30 AM - 9:00 PM (Last order 8:30 PM)"
+    },
+    {
+      "label": "Wait & Tip",
+      "value": "~30 min on Friday evening; takeout skips the line (no delivery)"
+    }
+  ],
   "source_folder": "202612121101",
   "body": [
     "On a Friday evening, my wife and I wanted to kick off the weekend with a hearty dinner, so we headed to a popular jjamppong (Korean-Chinese spicy noodle soup) spot in Sangdong, Bucheon that always seems to have a line.",
