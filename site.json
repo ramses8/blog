@@ -7,5 +7,14 @@
   "base_path": "/blog",
   "custom_domain": "",
   "adsense_client": "",
-  "ga_measurement_id": "G-BMQHDDKTBN"
+  "ga_measurement_id": "G-BMQHDDKTBN",
+  "giscus": {
+    "repo": "ramses8/blog",
+    "repo_id": "R_kgDOWRhBBw",
+    "category": "Announcements",
+    "category_id": "DIC_kwDOWRhBB84DNcxs",
+    "mapping": "pathname",
+    "theme": "preferred_color_scheme",
+    "lang": "en"
+  }
 }
