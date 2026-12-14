@@ -70,7 +70,11 @@
     "## The 200-Shrimp Cleanup Crew Gets to Work",
     "Once acclimation was done, I released all 200 Neocaridina shrimp into the 45cm cube tank.",
     "As soon as they reached the substrate, they scattered in every direction and started grazing right away. Small algae-covered rocks quickly turned into crowded feeding spots.",
-    "Dozens climbed straight onto the Bolbitis leaves, picking off strands one by one. Even the moss-covered driftwood became busy territory.",
+    "[VIDEO:1]",
+    "Dozens swarmed over the algae-covered stones and plants, picking away without stopping.",
+    "[VIDEO:3]",
+    "Others climbed straight onto the Bolbitis leaves, pulling off strands one by one. Even the moss-covered driftwood became busy territory.",
+    "[VIDEO:2]",
     "[PHOTO:6]",
     "They reached deep between the Fissidens moss fronds to pull out hidden algae threads. Nothing was left untouched.",
     "[PHOTO:7]",
@@ -198,6 +202,26 @@
       "no": 20,
       "filename": "20.jpg",
       "alt": "Small fish swimming calmly between clean hornwort and Bolbitis plants"
+    }
+  ],
+  "videos": [
+    {
+      "no": 1,
+      "youtube_id": "Tsa5FWswL-I",
+      "youtube_url": "https://youtu.be/Tsa5FWswL-I",
+      "title": "Neocaridina Shrimp Swarming an Algae-Covered Stone (45cm Planted Tank)"
+    },
+    {
+      "no": 2,
+      "youtube_id": "S5Lwtii-DhU",
+      "youtube_url": "https://youtu.be/S5Lwtii-DhU",
+      "title": "Neocaridina Shrimp Cleaning Hair Algae Off Bolbitis Leaves"
+    },
+    {
+      "no": 3,
+      "youtube_id": "Yl_Fi83yiv8",
+      "youtube_url": "https://youtu.be/Yl_Fi83yiv8",
+      "title": "200 Freshwater Shrimp Grazing Hair Algae in a 45cm Cube Aquarium"
     }
   ],
   "places": []
