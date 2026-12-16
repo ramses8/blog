@@ -63,6 +63,7 @@ article.post h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px so
 article.post p { margin: 0 0 16px; font-size: 1.03rem; }
 figure.photo { margin: 22px 0; }
 figure.photo img { width: 100%; height: auto; border-radius: 10px; display: block; border: 1px solid var(--border); }
+figure.photo.cover-hero img { width: auto; max-width: 100%; max-height: 540px; margin: 0 auto; }
 figure.photo figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; text-align: center; }
 figure.video-embed { margin: 24px 0; }
 .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: #000; }
@@ -128,6 +129,7 @@ footer.site-footer {
   article.post h2 { font-size: 1.22rem; margin: 26px 0 10px; }
   article.post p { font-size: 0.98rem; line-height: 1.68; margin-bottom: 13px; }
   figure.photo { margin: 14px 0; }
+  figure.photo.cover-hero img { max-height: 440px; }
   .quick-info { padding: 14px; margin: 14px 0 22px; }
   .qi-grid { grid-template-columns: 1fr; gap: 8px; }
   .location-card { padding: 14px; margin: 20px 0; }
