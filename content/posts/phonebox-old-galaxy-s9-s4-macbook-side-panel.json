@@ -1,0 +1,158 @@
+{
+  "slug": "phonebox-old-galaxy-s9-s4-macbook-side-panel",
+  "title": "PhoneBox: Turning an Old Galaxy S9 and S4 into MacBook Side Panels",
+  "meta_description": "How I set up PhoneBox on an old Galaxy S9 (USB) and Galaxy S4 (Wi-Fi) as MacBook side panels, with fixes for port conflicts, QR pairing, and missing weather.",
+  "category": "Tech & Gear",
+  "tags": [
+    "phonebox",
+    "galaxy-s9",
+    "galaxy-s4",
+    "old-android-phone",
+    "macbook",
+    "open-source",
+    "desk-setup"
+  ],
+  "published_at": "2026-12-28",
+  "cover_photo": 5,
+  "cover_image": null,
+  "quick_info": [
+    {
+      "label": "App",
+      "value": "PhoneBox 0.13.3 (free, MIT license)"
+    },
+    {
+      "label": "Phones",
+      "value": "Galaxy S9 (Android 10), Galaxy S4 LTE-A (Android 5.0.1)"
+    },
+    {
+      "label": "Computer",
+      "value": "MacBook Air M4 (macOS 15.7)"
+    },
+    {
+      "label": "Connection",
+      "value": "USB for the S9, Wi-Fi for the S4"
+    }
+  ],
+  "source_folder": "202612282331",
+  "body": [
+    "I have an unused Galaxy S9 sitting around, plus an even older Galaxy S4. Too good to throw away, too old to use every day.",
+    "Then I found PhoneBox, a program that turns a spare Android phone into a small panel that sits next to your computer.",
+    "Here is how I connected both phones to my MacBook: the S9 over USB and the S4 over Wi-Fi.",
+    "[PHOTO:1]",
+    "## What Is PhoneBox?",
+    "You install a small agent on your computer and an app on the phone. The phone then shows things like the time, weather, the song that is playing, and CPU and memory usage.",
+    "It is free and open source (MIT license). You don't need an account, and you don't need to root the phone.",
+    "It works with Windows, Linux, and macOS, and the phone needs Android 5 or later. On an iPhone you can apparently open the panel in Safari instead of an app, but I haven't tried that.",
+    "Important: download it only from the official GitHub page, https://github.com/ersinkoc/phonebox. The official docs mention a report of a fake site whose download contained a crypto miner.",
+    "## 1. Installing It on the Mac",
+    "My setup: MacBook Air M4 (macOS 15.7), Galaxy S9 (Android 10), and PhoneBox 0.13.3.",
+    "Installation is one line in the terminal:",
+    "```bash\ncurl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash\n```",
+    "I let Claude Code handle the install for me. It also installs adb, the tool needed for the USB connection.",
+    "It didn't work on the first try, though. PhoneBox uses port 8765, and another program on my Mac was already using it. I switched to 8767 instead:",
+    "```bash\ncurl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash -s -- --port 8767\n```",
+    "The adb download also hung for quite a while. Once I stopped it, the installer fetched the file from another source and finished.",
+    "## 2. Preparing the Phone",
+    "For a USB connection, you need to turn on USB debugging. On the Galaxy S9:",
+    "1. Go to Settings > About phone > Software information.",
+    "2. Tap Build number seven times to unlock Developer options.",
+    "3. Open Developer options and turn on USB debugging.",
+    "4. Connect the phone to the Mac and tap Allow on the prompt that appears on the phone.",
+    "Use a cable that supports data, because charge-only cables won't work. Also, a computer you allow for USB debugging can control the phone, so only allow your own.",
+    "[PHOTO:2]",
+    "## 3. Connecting the Galaxy S9",
+    "Open the settings page in a browser on the Mac. The default address is http://127.0.0.1:8765. Mine is 8767 because I changed the port.",
+    "When you plug in the phone, PhoneBox asks whether you trust it. Click Trust. Then go to General > Phone connection and click Install the phone app.",
+    "And there it was!",
+    "[PHOTO:3]",
+    "The clock, weather, music, CPU, GPU, memory, and network all fit on one screen. It even came up in Korean from the start.",
+    "The weather, however, was for Tallinn, Estonia. You can change the location in the settings, so I set mine to Seoul.",
+    "## 4. Sending Notifications to the Phone",
+    "You can also push a notification to the phone screen with one command from the Mac:",
+    "```bash\ncurl -X POST http://127.0.0.1:8767/api/notify \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"title\":\"Test\",\"text\":\"PhoneBox is connected\",\"level\":\"ok\"}'\n```",
+    "[PHOTO:4]",
+    "The test notification popped up at the bottom. If you run automated jobs, this could be a handy way to see when one finishes.",
+    "[PHOTO:5]",
+    "Animated AI eyes have been trending on social media lately, so I tried them on PhoneBox too.",
+    "[VIDEO:1]",
+    "Later on, I'd like to connect it to n8n.",
+    "## 5. Trying an Even Older Galaxy S4",
+    "While I was at it, I set up an even older phone: a Galaxy S4 LTE-A (SHV-E330L) on Android 5.0.1. PhoneBox needs Android 5, so it only just qualifies.",
+    "[PHOTO:6]",
+    "This time I used Wi-Fi instead of USB. With Wi-Fi, you don't need Developer options or USB debugging.",
+    "1. On the Mac settings page, open General > Wi-Fi & Tailscale, turn on the Wi-Fi connection, save, and click Restart to apply.",
+    "2. Download and install the PhoneBox APK on the phone. You need to briefly allow Unknown sources under Settings > Security.",
+    "3. Click Pair a phone over Wi-Fi on the Mac and scan the QR code with the phone.",
+    "4. If the confirmation codes on the phone and the Mac match, click Pair.",
+    "Turn Unknown sources back off once the app is installed. The Mac and the phone also need to be on the same router.",
+    "The steps are simple, but with a phone this old, small problems kept coming up.",
+    "## Problem: The QR Code Wouldn't Scan",
+    "My S4 couldn't read the QR code. In that case, click Copy the pairing link on the Mac, move the link to the phone, and use the app's option to paste a pairing link.",
+    "Claude Code made a temporary page on my Mac, so I only had to tap a button on the S4 to connect.",
+    "Anyone who has the pairing link can connect, so send it only to yourself. It expires after 5 minutes.",
+    "## Problem: The Old WebView Warning",
+    "Once connected, I got a warning about an old WebView, the component that draws web pages inside apps.",
+    "On Android 5, version 95 is the last one available, and that is exactly what my S4 had. The panel works with version 80 or later, so you can just close the warning. Below 80, you need to update it.",
+    "## Problem: No Weather on the Galaxy S4",
+    "This one took the longest. The panel loaded, but the weather stayed empty.",
+    "The cause was a certificate. The weather server relies on ISRG Root X1, which Android versions below 7.1.1 don't recognize. I installed it on the phone myself:",
+    "1. Download the ISRG Root X1 certificate (pem) from https://letsencrypt.org/certificates and rename the file to isrgrootx1.crt.",
+    "2. Set a screen lock (PIN or pattern) on the phone. Without one, the certificate can't be installed.",
+    "3. Go to Settings > Security, choose to install from device storage, and pick the file.",
+    "4. Leave the purpose set to VPN and apps, then confirm.",
+    "5. Close PhoneBox and open it again.",
+    "Downloading the file is not enough. It is installed only when it appears in the User tab under Settings > Security > Trusted credentials.",
+    "Get certificates only from the official site, and never install one from an unknown source.",
+    "I reopened the app, and the weather finally showed up!",
+    "## Final Thoughts",
+    "I've only just set this up, so this isn't a long-term review. Still, the phones in my drawer have a job again.",
+    "If you have an old Android phone lying around, give it a try.",
+    "[PHOTO:7]"
+  ],
+  "images": [
+    {
+      "no": 1,
+      "filename": "01.jpg",
+      "alt": "Galaxy S9 resting on a MacBook keyboard before setup"
+    },
+    {
+      "no": 2,
+      "filename": "02.jpg",
+      "alt": "USB debugging switched on in the Galaxy S9 developer options"
+    },
+    {
+      "no": 3,
+      "filename": "03.jpg",
+      "alt": "PhoneBox home screen with clock, weather, music, CPU, GPU and memory widgets"
+    },
+    {
+      "no": 4,
+      "filename": "04.jpg",
+      "alt": "Test notification popping up at the bottom of the PhoneBox screen"
+    },
+    {
+      "no": 5,
+      "filename": "05.jpg",
+      "alt": "Galaxy S9 on a stand running PhoneBox with the animated eyes widget"
+    },
+    {
+      "no": 6,
+      "filename": "06.jpg",
+      "alt": "Galaxy S4 LTE-A connected to PhoneBox over Wi-Fi"
+    },
+    {
+      "no": 7,
+      "filename": "07.jpg",
+      "alt": "Galaxy S4 running PhoneBox with the animated eyes widget"
+    }
+  ],
+  "videos": [
+    {
+      "no": 1,
+      "youtube_id": "tPLk8Wl7G-U",
+      "youtube_url": "https://youtu.be/tPLk8Wl7G-U",
+      "title": "PhoneBox Animated Eyes on an Old Galaxy S9"
+    }
+  ],
+  "places": []
+}
