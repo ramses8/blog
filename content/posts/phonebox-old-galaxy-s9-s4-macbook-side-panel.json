@@ -107,7 +107,8 @@
     "## Final Thoughts",
     "I've only just set this up, so this isn't a long-term review. Still, the phones in my drawer have a job again.",
     "If you have an old Android phone lying around, give it a try.",
-    "[PHOTO:7]"
+    "[PHOTO:7]",
+    "[VIDEO:2]"
   ],
   "images": [
     {
@@ -152,6 +153,12 @@
       "youtube_id": "tPLk8Wl7G-U",
       "youtube_url": "https://youtu.be/tPLk8Wl7G-U",
       "title": "PhoneBox Animated Eyes on an Old Galaxy S9"
+    },
+    {
+      "no": 2,
+      "youtube_id": "LI9-XWPDrsI",
+      "youtube_url": "https://youtu.be/LI9-XWPDrsI",
+      "title": "PhoneBox Running on a Galaxy S4 over Wi-Fi"
     }
   ],
   "places": []
