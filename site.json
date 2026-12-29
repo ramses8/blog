@@ -17,5 +17,30 @@
     "mapping": "pathname",
     "theme": "preferred_color_scheme",
     "lang": "en"
-  }
+  },
+  "affiliate_cards": [
+    {
+      "posts": [
+        "on-river-station-han-river-bar-seoul",
+        "sagyejeoljip-gangnam-yellowtail-oysters-seoul"
+      ],
+      "title": "See the Han River by boat",
+      "text": "The Eland cruise departs from Yeouido in Seoul. Check sailing times and prices before you go.",
+      "button": "Check Han River cruises on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1719985&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F6874-eland-han-river-cruise-seoul%2F"
+    },
+    {
+      "posts": [
+        "on-river-station-han-river-bar-seoul",
+        "sagyejeoljip-gangnam-yellowtail-oysters-seoul",
+        "neulkong-24h-kongnamul-gukbap-bucheon",
+        "hwahyang-gat-jjamppong-bucheon-review",
+        "samsan-wholesale-market-incheon-guide"
+      ],
+      "title": "Visiting Korea? Get mobile data first",
+      "text": "An eSIM keeps maps and translation apps working while you travel. Check that your phone supports eSIM before buying.",
+      "button": "See Korea eSIM plans on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1719986&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F39587-4g-esim-south-korea%2F"
+    }
+  ]
 }
