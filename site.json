@@ -20,23 +20,80 @@
   },
   "affiliate_cards": [
     {
-      "posts": [
-        "on-river-station-han-river-bar-seoul",
-        "sagyejeoljip-gangnam-yellowtail-oysters-seoul"
-      ],
+      "id": "gwangjang_food_tour",
+      "when": "시장·길거리 음식·식당 방문기. 서울과 근교(인천·부천 등)의 음식 글.",
+      "title": "Taste more Korean street food",
+      "text": "Join an English-speaking guide at Gwangjang Market in Seoul and try around 10 dishes in one evening.",
+      "button": "See the Gwangjang Market food tour on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720010&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F87680-seoul-food-tour%2F"
+    },
+    {
+      "id": "kimchi_class",
+      "when": "김치·국밥·전골·백숙 같은 전통 한식이나 집밥, 한국 음식 문화가 중심인 글.",
+      "title": "Make your own kimchi in Seoul",
+      "text": "A beginner-friendly class where you learn to make kimchi step by step in a hanok (traditional Korean house).",
+      "button": "See the kimchi class on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720011&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1595-kimchi-culture-experience-seoul%2F"
+    },
+    {
+      "id": "han_river_cruise",
+      "when": "한강·야경·여의도 등 서울 나들이 글. 서울이 아닌 지역의 글에는 넣지 않음.",
       "title": "See the Han River by boat",
       "text": "The Eland cruise departs from Yeouido in Seoul. Check sailing times and prices before you go.",
       "button": "Check Han River cruises on Klook",
       "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1719985&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F6874-eland-han-river-cruise-seoul%2F"
     },
     {
-      "posts": [
-        "on-river-station-han-river-bar-seoul",
-        "sagyejeoljip-gangnam-yellowtail-oysters-seoul",
-        "neulkong-24h-kongnamul-gukbap-bucheon",
-        "hwahyang-gat-jjamppong-bucheon-review",
-        "samsan-wholesale-market-incheon-guide"
-      ],
+      "id": "coex_aquarium",
+      "when": "물고기·수족관 매장·아쿠아리움 방문기, 강남·코엑스 나들이 글. 집 어항 관리 글에는 넣지 않음.",
+      "title": "Love fish? Visit the COEX aquarium",
+      "text": "SEA LIFE COEX Seoul Aquarium is in Gangnam, next to the COEX shopping mall.",
+      "button": "Check aquarium tickets on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720012&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F8185-coex-aquarium-admission-ticket-seoul%2F"
+    },
+    {
+      "id": "lotte_world",
+      "when": "아이와 가는 나들이, 놀이공원, 잠실 글.",
+      "title": "Plan a day at Lotte World",
+      "text": "A large indoor and outdoor theme park in Jamsil, Seoul.",
+      "button": "Check Lotte World tickets on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720016&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F251-lotte-world-seoul%2F"
+    },
+    {
+      "id": "n_seoul_tower",
+      "when": "남산·명동·서울 전망이나 야경 명소 글.",
+      "title": "See Seoul from above",
+      "text": "N Seoul Tower looks out over the city from Namsan Mountain.",
+      "button": "Check N Seoul Tower tickets on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720019&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F412-n-seoul-tower-seoul%2F"
+    },
+    {
+      "id": "hanbok_rental",
+      "when": "궁궐·한옥·북촌·전통문화 글.",
+      "title": "Wear a hanbok at Gyeongbokgung",
+      "text": "Rent a hanbok near Gyeongbokgung Palace. Hairstyling options are available.",
+      "button": "See hanbok rental on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720021&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F7955-hanbok-rental-voucher-at-kyeonbokgung-store-in-hanboknam-seoul%2F"
+    },
+    {
+      "id": "nami_island",
+      "when": "자연·정원·꽃·단풍·겨울 풍경, 서울 근교 당일 여행 글.",
+      "title": "Take a day trip to Nami Island",
+      "text": "Day tours from Seoul with round-trip transport. Some packages add a garden, rail bike or alpaca farm.",
+      "button": "See Nami Island day tours on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720013&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2528-nami-island-garden-morning-calm-seoul%2F"
+    },
+    {
+      "id": "dmz_tour",
+      "when": "한국 역사·전쟁·파주·북한 접경 지역 글.",
+      "title": "Visit the DMZ from Seoul",
+      "text": "Guided day tours to the border area between South and North Korea.",
+      "button": "See DMZ tours on Klook",
+      "url": "https://affiliate.klook.com/redirect?aid=151050&aff_adid=1720022&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F216-dmz-tour-gyeonggi-do%2F"
+    },
+    {
+      "id": "korea_esim",
+      "when": "외국인 여행객이 찾아갈 만한 한국의 식당·카페·시장·명소 글에 두루 맞음. 더 직접 맞는 상품이 있으면 두 번째로 넣음.",
       "title": "Visiting Korea? Get mobile data first",
       "text": "An eSIM keeps maps and translation apps working while you travel. Check that your phone supports eSIM before buying.",
       "button": "See Korea eSIM plans on Klook",
