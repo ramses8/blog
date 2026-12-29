@@ -66,7 +66,7 @@
 <p>You install a small agent on your computer and an app on the phone. The phone then shows things like the time, weather, the song that is playing, and CPU and memory usage.</p>
 <p>It is free and open source (MIT license). You don&#x27;t need an account, and you don&#x27;t need to root the phone.</p>
 <p>It works with Windows, Linux, and macOS, and the phone needs Android 5 or later. On an iPhone you can apparently open the panel in Safari instead of an app, but I haven&#x27;t tried that.</p>
-<p>Important: download it only from the official GitHub page, https://github.com/ersinkoc/phonebox. The official docs mention a report of a fake site whose download contained a crypto miner.</p>
+<p>Important: download it only from the official GitHub page, <a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener noreferrer">https://github.com/ersinkoc/phonebox</a>. The official docs mention a report of a fake site whose download contained a crypto miner.</p>
 <h2>1. Installing It on the Mac</h2>
 <p>My setup: MacBook Air M4 (macOS 15.7), Galaxy S9 (Android 10), and PhoneBox 0.13.3.</p>
 <p>Installation is one line in the terminal:</p>
@@ -126,7 +126,7 @@
 <h2>Problem: No Weather on the Galaxy S4</h2>
 <p>This one took the longest. The panel loaded, but the weather stayed empty.</p>
 <p>The cause was a certificate. The weather server relies on ISRG Root X1, which Android versions below 7.1.1 don&#x27;t recognize. I installed it on the phone myself:</p>
-<p>1. Download the ISRG Root X1 certificate (pem) from https://letsencrypt.org/certificates and rename the file to isrgrootx1.crt.</p>
+<p>1. Download the ISRG Root X1 certificate (pem) from <a href="https://letsencrypt.org/certificates" target="_blank" rel="noopener noreferrer">https://letsencrypt.org/certificates</a> and rename the file to isrgrootx1.crt.</p>
 <p>2. Set a screen lock (PIN or pattern) on the phone. Without one, the certificate can&#x27;t be installed.</p>
 <p>3. Go to Settings &gt; Security, choose to install from device storage, and pick the file.</p>
 <p>4. Leave the purpose set to VPN and apps, then confirm.</p>
